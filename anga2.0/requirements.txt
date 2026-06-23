@@ -144,7 +144,7 @@ typing-extensions==3.10.0.2
 typing-utils==0.1.0
 tzdata==2022.2
 tzlocal==2.1
-ujson==5.4.0
+ujson==5.13.0
 urllib3==1.26.18
 wcwidth==0.2.5
 webexteamssdk==1.6.1
